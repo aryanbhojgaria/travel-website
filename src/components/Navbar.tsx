@@ -9,16 +9,18 @@ import MagneticButton from "./MagneticButton";
 const navLinks = [
     { label: "Home", href: "/#home" },
     { label: "Explore", href: "/#explore" },
-    { label: "Tools", href: "/#tools" }, // Groups packing, food, etc on homepage 
+    { label: "Tools", href: "/#tools" },
     { label: "FAQ", href: "/#faq" },
-    { label: "Task 1", href: "https://plain-darling-366250.framer.app" },
 ];
 
 const featureLinks = [
-    { label: "Packing Assistant", href: "/packing" },
-    { label: "Food Finder", href: "/food" },
-    { label: "Hotels & Airbnb", href: "/stays" },
-    { label: "Hidden Places", href: "/hidden-gems" },
+    { label: "Trip Planner", href: "/trip-planner" },
+    { label: "AI Copilot", href: "/ai-copilot" },
+    { label: "World Map", href: "/world-map" },
+    { label: "Dashboard", href: "/dashboard" },
+    { label: "Packing", href: "/packing" },
+    { label: "Food", href: "/food" },
+    { label: "Stays", href: "/stays" },
     { label: "Shopping", href: "/shopping" },
 ];
 
